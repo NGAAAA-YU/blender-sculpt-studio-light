@@ -1,0 +1,16 @@
+# Python caches
+__pycache__/
+*.py[cod]
+
+# Blender temporary / backup files
+*.blend1
+*.blend2
+optix7cache.db*
+
+# Local test folders
+_smoke_test/
+renders/
+
+# OS metadata
+.DS_Store
+Thumbs.db
